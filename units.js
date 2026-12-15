@@ -29,3 +29,11 @@ export function poundsToKg(pounds) {
 export function kgToPounds(kg) {
   return kg / 0.45359236;
 }
+
+export function litersToGallons(liters) {
+  return liters / 3.785411784;
+}
+
+export function gallonsToLiters(gallons) {
+  return gallons * 3.785411784;
+}

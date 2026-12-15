@@ -10,6 +10,8 @@ import {
   celsiusToFahrenheit,
   poundsToKg,
   kgToPounds,
+  litersToGallons,
+  gallonsToLiters,
 } from './units.js';
 
 test('feetToInches multiplies by 12', () => {
@@ -71,4 +73,19 @@ test('kgToPounds converts kilograms to pounds', () => {
 test('poundsToKg and kgToPounds are inverses', () => {
   assert.ok(Math.abs(kgToPounds(poundsToKg(5)) - 5) < 1e-9);
   assert.ok(Math.abs(kgToPounds(poundsToKg(10)) - 10) < 1e-9);
+});
+
+test('gallonsToLiters converts US gallons to liters', () => {
+  assert.ok(Math.abs(gallonsToLiters(1) - 3.785411784) < 1e-9);
+  assert.ok(Math.abs(gallonsToLiters(0)) < 1e-9);
+});
+
+test('litersToGallons converts liters to US gallons', () => {
+  assert.ok(Math.abs(litersToGallons(3.785411784) - 1) < 1e-9);
+  assert.ok(Math.abs(litersToGallons(0)) < 1e-9);
+});
+
+test('litersToGallons and gallonsToLiters are inverses', () => {
+  assert.ok(Math.abs(gallonsToLiters(litersToGallons(7)) - 7) < 1e-9);
+  assert.ok(Math.abs(litersToGallons(gallonsToLiters(3)) - 3) < 1e-9);
 });
