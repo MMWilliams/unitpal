@@ -1,0 +1,17 @@
+{
+  "name": "unitpal",
+  "version": "0.1.0",
+  "description": "Tiny zero-dependency unit conversions in the browser and Node.",
+  "type": "module",
+  "main": "units.js",
+  "exports": "./units.js",
+  "files": ["units.js"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["units", "conversion", "feet", "inches", "miles", "temperature", "math"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
