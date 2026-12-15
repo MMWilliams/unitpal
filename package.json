@@ -9,7 +9,7 @@
   "scripts": {
     "test": "node --test"
   },
-  "keywords": ["units", "conversion", "feet", "inches", "miles", "temperature", "math"],
+  "keywords": ["units", "conversion", "feet", "inches", "miles", "temperature", "weight", "pounds", "kilograms", "math"],
   "license": "MIT",
   "engines": {
     "node": ">=20"
