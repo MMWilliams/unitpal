@@ -21,3 +21,11 @@ export function fahrenheitToCelsius(fahrenheit) {
 export function celsiusToFahrenheit(celsius) {
   return celsius * (9 / 5) + 32;
 }
+
+export function poundsToKg(pounds) {
+  return pounds * 0.45359236;
+}
+
+export function kgToPounds(kg) {
+  return kg / 0.45359236;
+}

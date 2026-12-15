@@ -11,6 +11,8 @@ No build step, no dependencies, no surprises.
 - `kmToMiles(km)`
 - `fahrenheitToCelsius(fahrenheit)`
 - `celsiusToFahrenheit(celsius)`
+- `poundsToKg(pounds)`
+- `kgToPounds(kg)`
 
 Each function is small and pure: give in, get out, nothing else happens.
 

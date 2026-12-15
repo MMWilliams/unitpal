@@ -8,6 +8,8 @@ import {
   kmToMiles,
   fahrenheitToCelsius,
   celsiusToFahrenheit,
+  poundsToKg,
+  kgToPounds,
 } from './units.js';
 
 test('feetToInches multiplies by 12', () => {
@@ -54,4 +56,18 @@ test('celsiusToFahrenheit maps freezing and boiling points', () => {
 
 test('fahrenheitToCelsius and celsiusToFahrenheit are inverses', () => {
   assert.ok(Math.abs(celsiusToFahrenheit(fahrenheitToCelsius(98.6)) - 98.6) < 1e-9);
+});
+
+test('poundsToKg converts pounds to kilograms', () => {
+  assert.ok(Math.abs(poundsToKg(1) - 0.45359236) < 1e-9);
+  assert.ok(Math.abs(poundsToKg(0)) < 1e-9);
+});
+
+test('kgToPounds converts kilograms to pounds', () => {
+  assert.ok(Math.abs(kgToPounds(0.45359236) - 1) < 1e-9);
+  assert.ok(Math.abs(kgToPounds(0)) < 1e-9);
+});
+
+test('poundsToKg and kgToPounds are inverses', () => {
+  assert.ok(Math.abs(kgToPounds(poundsToKg(5)) - 5) < 1e-9);
 });
