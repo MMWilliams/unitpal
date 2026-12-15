@@ -70,4 +70,5 @@ test('kgToPounds converts kilograms to pounds', () => {
 
 test('poundsToKg and kgToPounds are inverses', () => {
   assert.ok(Math.abs(kgToPounds(poundsToKg(5)) - 5) < 1e-9);
+  assert.ok(Math.abs(kgToPounds(poundsToKg(10)) - 10) < 1e-9);
 });
