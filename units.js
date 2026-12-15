@@ -30,10 +30,12 @@ export function kgToPounds(kg) {
   return kg / 0.45359236;
 }
 
+const US_GALLON_LITERS = 3.785411784;
+
 export function litersToGallons(liters) {
-  return liters / 3.785411784;
+  return liters / US_GALLON_LITERS;
 }
 
 export function gallonsToLiters(gallons) {
-  return gallons * 3.785411784;
+  return gallons * US_GALLON_LITERS;
 }
